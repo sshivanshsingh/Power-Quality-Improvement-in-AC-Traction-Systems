@@ -153,7 +153,7 @@ screenshots/
 
 ## Author
 
-**Shoumik Gunda**
+**Sai Shivansh Singh**
 
 
 
